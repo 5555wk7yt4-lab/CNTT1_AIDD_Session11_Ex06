@@ -1,0 +1,86 @@
+﻿
+> test
+> node --test
+
+TAP version 13
+# Subtest: đặt được một lịch hợp lệ
+ok 1 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 199.3151
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 2 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 3.4201
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 3 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 9.229
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 4 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 18.1676
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 5 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 18.2397
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 6 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 10.428
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 7 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 18.8833
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 8 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 2.529
+  type: 'test'
+  ...
+# Subtest: 1. hủy lịch trong tương lai thì được
+ok 9 - 1. hủy lịch trong tương lai thì được
+  ---
+  duration_ms: 224.4905
+  type: 'test'
+  ...
+# Subtest: 2a. hủy lịch đã qua thì bị từ chối (409), lịch vẫn Đã đặt
+ok 10 - 2a. hủy lịch đã qua thì bị từ chối (409), lịch vẫn Đã đặt
+  ---
+  duration_ms: 18.0506
+  type: 'test'
+  ...
+# Subtest: 2b. hủy lịch đã bắt đầu (đang diễn ra) thì bị từ chối (409), lịch vẫn Đã đặt
+ok 11 - 2b. hủy lịch đã bắt đầu (đang diễn ra) thì bị từ chối (409), lịch vẫn Đã đặt
+  ---
+  duration_ms: 16.0339
+  type: 'test'
+  ...
+# Subtest: 3. Hủy các buổi còn lại chỉ hủy những buổi chưa bắt đầu
+ok 12 - 3. Hủy các buổi còn lại chỉ hủy những buổi chưa bắt đầu
+  ---
+  duration_ms: 20.4838
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 422.8241
